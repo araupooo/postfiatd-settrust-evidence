@@ -1,0 +1,16 @@
+$ git clone pack2 clone-settrust
+$ cd clone-settrust && git rev-parse HEAD
+d9baca195121f2baf3c0adee5a3c942b7cb8d20d
+$ python3 evidence/2026-12-25-settrust/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 50/50 cases passed
+digest: 4524018492e3cacdabe7ccfa433bd4b107cb940551d69adcf47c09218a4e6b74
+$ cd evidence/2026-12-25-settrust && sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
+CLEAN CLONE PASS
