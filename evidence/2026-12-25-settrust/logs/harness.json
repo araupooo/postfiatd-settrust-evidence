@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type20_delegatable_optional_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_allows_trustset_flags_rejects_others",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "no_tx_feature_gate_no_extra_features",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "deepfreeze_flags_gated_in_preflight",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "ltripplestate_object_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "line_keylet_canonical_minmax_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_illegal_net_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_native_limit_bad_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_sentinel",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_negative_limit_bad_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_and_positive_limit_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_no_issuer_dst_needed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_no_delegate_object",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_no_delegate_and_general_grant_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_granular_other_flag_or_quality_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_granular_cannot_create_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_granular_missing_permission_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "permission_granular_limit_unchanged_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_account_ter_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_setauth_requires_requireauth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_fix_enabled_dst_is_src",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_self_fix_disabled_existing_line_passes",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_dst_gated_vs_ungated",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_disallow_incoming_trustline",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_pseudo_existing_or_lp_token_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_pseudo_empty",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_amm_pseudo_wrong_currency",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_vault_loanbroker_pseudo_existing_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_other_pseudo_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_nofreeze_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_set_clear_conflict",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_requires_freeze",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_deepfreeze_on_frozen_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_missing_dst_tec_no_dst",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_self_legacy_line_deleted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_new_line_low_side",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_high_side_peer_default_ripple",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_redundant_defaults",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_reserve_owner_count_gate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_trustcreate_failures",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_update_limit_and_quality",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_noripple_set_clear",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_noripple_negative_balance_fix1578",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_freeze_auth_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_reserve_set_owner_increase",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_default_line_deleted_owner_decrease",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_reserve_increase_insuf_reserve",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_bad_currency_line_deleted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_existing_balance_sign_and_limit_side",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_trustdelete_dir_remove_failure",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "4524018492e3cacdabe7ccfa433bd4b107cb940551d69adcf47c09218a4e6b74",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
